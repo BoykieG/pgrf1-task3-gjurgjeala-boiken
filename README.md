@@ -1,6 +1,6 @@
 # Úloha 3: Transformace a zobrazení drátového modelu 3D tělesa
 
-**Cvičení:** c03 | **Autor:** Gjurgjeala Boiken | **Předmět:** PGRF1
+**Cvičení:** c02 | **Autor:** Gjurgjeala Boiken | **Předmět:** PGRF1
 
 ## Spuštění
 
